@@ -1,0 +1,16 @@
+{
+  "name": "lifeora",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lifeora — a calm personal dashboard for tasks, goals, habits, schedule and reflection.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prestart": "node scripts/build.mjs",
+    "start": "node server.js",
+    "test": "node scripts/smoke-test.mjs"
+  }
+}
