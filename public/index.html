@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lifeora — your everyday life, in one calm place</title>
+  <meta name="description" content="Lifeora is a calm personal dashboard for tasks, goals, habits, schedule and reflection.">
+  <meta name="theme-color" content="#f4eee2">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" data-view="today" aria-label="Lifeora home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M3 18h18"></path>
+            <path d="M7 18a5 5 0 0 1 10 0"></path>
+            <path d="M12 5v3M5.6 8.6l2.1 2.1M18.4 8.6l-2.1 2.1"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Lifeora</strong>
+          <small>live a little better</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <button type="button" class="nav-item" data-view="today" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <span class="nav-label">Today</span>
+          <span class="nav-count">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="goals">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="5"></circle>
+            <circle cx="12" cy="12" r="1"></circle>
+          </svg>
+          <span class="nav-label">Goals</span>
+          <span class="nav-count">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="habits">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21v-8"></path>
+            <path d="M12 13c0-4 3-7 8-7 0 4-3 7-8 7Z"></path>
+            <path d="M12 16c0-3-2-5-6-5 0 3 2 5 6 5Z"></path>
+          </svg>
+          <span class="nav-label">Habits</span>
+          <span class="nav-count">0</span>
+        </button>
+        <button type="button" class="nav-item" data-view="reflect">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.2 3.8a6 6 0 0 0-8.5 0L5 10.5V19h8.5l6.7-6.7a6 6 0 0 0 0-8.5Z"></path>
+            <path d="M16 8 4 20"></path>
+          </svg>
+          <span class="nav-label">Reflect</span>
+          <span class="nav-count">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="sync-badge" id="sync-badge" data-state="saved">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="sync-text">All changes saved</span>
+        </div>
+        <p class="sidebar-quote" id="sidebar-quote"></p>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <section class="view" id="view-today" aria-label="Today"></section>
+      <section class="view" id="view-goals" aria-label="Goals"></section>
+      <section class="view" id="view-habits" aria-label="Habits"></section>
+      <section class="view" id="view-reflect" aria-label="Reflect"></section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
